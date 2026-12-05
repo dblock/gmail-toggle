@@ -15,7 +15,7 @@ permissions:
 jobs:
   release:
     name: Release Extension
-    uses: dblock/npm-package-release/.github/workflows/release.yml@v0.3.0
+    uses: dblock/npm-package-release/.github/workflows/release.yml@v0.6.0
     with:
       config: npr.config.mjs
       version: ${{ inputs.version }}
