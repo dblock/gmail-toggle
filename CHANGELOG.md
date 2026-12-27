@@ -2,6 +2,7 @@
 
 ## 0.6.3 (Next)
 
+* [#38](https://github.com/dblock/gmail-toggle/pull/38): Pin GitHub Actions to commit SHAs, and have Dependabot update npm-package-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ## 0.6.2 (2026/11/27)
